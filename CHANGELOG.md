@@ -16,6 +16,10 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 - `sha256=` on a receipt that is not `file:` is now a parse error. Before, `cmd:`, `dir:` and `http:` receipts ignored it and could pass without any checksum.
 
+### Fixed
+
+- Command-line usage errors now identify missing and invalid values for `--timeout`, `--min-instruments`, `--ledger`, and `--target`.
+
 ## [0.1.0] - 2026-10-11
 
 ### Added
